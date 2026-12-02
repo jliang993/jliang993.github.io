@@ -156,15 +156,16 @@ function restoreExportTitle(){
  document.title=titleBeforeExport;titleBeforeExport=null;
  document.documentElement.classList.remove('exporting-pdf');
 }
-async function exportPDF(){
+function exportPDF(){
  closeDialogs();Labs.stop();Labs.mountAll();
  toast('正在准备整讲 PDF；打印窗口打开后请选择“另存为 PDF”。');
- const pending=[globalThis.LectureMath?.whenIdle?.(),document.fonts?.ready].filter(Boolean);
- if(pending.length)await Promise.allSettled(pending);
  titleBeforeExport=document.title;
  document.title=`MATH6015 - ${deckTitle}`;
  document.documentElement.classList.add('exporting-pdf');
- requestAnimationFrame(()=>window.print());
+ // Keep print() in the trusted click call stack. Awaiting fonts/MathJax or
+ // deferring to requestAnimationFrame can let transient user activation lapse,
+ // which makes some browsers open and immediately dismiss print preview.
+ window.print();
 }
 $('export-pdf').onclick=exportPDF;
 $('share').onclick=async()=>{const url=new URL(location.href);url.hash='/'+current.id;url.searchParams.set('lab',JSON.stringify(Labs.snapshot()));try{await navigator.clipboard.writeText(url.href);toast(location.protocol==='file:'?'已复制本机链接，包含当前页面与实验参数。':'已复制当前页面与实验参数链接。');}catch{history.replaceState(null,'',url.href);toast('页面与参数已写入地址栏，可直接复制地址。');}};
