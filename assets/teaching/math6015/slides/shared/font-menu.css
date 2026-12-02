@@ -29,17 +29,17 @@
 .font-settings > summary::after {
   content: "";
   display: inline-block;
-  width: 0.42em;
-  height: 0.42em;
-  margin: 0 0 0.22em 0.48em;
+  width: .42em;
+  height: .42em;
+  margin: 0 0 .22em .48em;
   border-right: 1.5px solid currentColor;
   border-bottom: 1.5px solid currentColor;
   transform: rotate(45deg);
-  transition: transform 0.15s ease;
+  transition: transform .15s ease;
 }
 
 .font-settings[open] > summary::after {
-  transform: translateY(0.2em) rotate(225deg);
+  transform: translateY(.2em) rotate(225deg);
 }
 
 .font-settings > summary:hover,
