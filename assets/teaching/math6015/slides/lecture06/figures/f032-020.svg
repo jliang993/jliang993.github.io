@@ -31,32 +31,32 @@
 <g id='page20'>
 <g stroke-miterlimit='10' transform='translate(-35.730026,48.626048)scale(0.996264,-0.996264)'>
 <g fill='#000' stroke='#000'>
-<g stroke-width='0.4'>
-<g stroke-width='0.4'>
+<g stroke-width='0.45'>
+<g stroke-width='0.45'>
 <g fill='#c0c0c0' stroke='#c0c0c0'>
 <g fill='#e6e6e6' stroke='#e6e6e6'>
 <path d='M0 0V111.48987M150 0V111.48987M300 0V111.48987' fill='none'/>
 </g>
 </g>
 </g>
-<g stroke-width='0.4'>
+<g stroke-width='0.45'>
 <g fill='#c0c0c0' stroke='#c0c0c0'>
 <g fill='#e6e6e6' stroke='#e6e6e6'>
 <path d='M0 0H300M0 27.87247H300M0 55.74493H300M0 83.6174H300M0 111.48987H300' fill='none'/>
 </g>
 </g>
 </g>
-<g stroke-width='0.2'>
+<g stroke-width='0.45'>
 <g fill='#808080' stroke='#808080'>
 <path d='M0-1.42278V1.4228M45.15381-1.42278V1.4228M71.56677-1.42278V1.4228M90.30762-1.42278V1.4228M104.8439-1.42278V1.4228M116.72287-1.42278V1.4228M126.76392-1.42278V1.4228M135.46143-1.42278V1.4228M143.13583-1.42278V1.4228M150-1.42278V1.4228M195.15381-1.42278V1.4228M221.56677-1.42278V1.4228M240.30762-1.42278V1.4228M254.8439-1.42278V1.4228M266.72287-1.42278V1.4228M276.76392-1.42278V1.4228M285.46143-1.42278V1.4228M293.13583-1.42278V1.4228' fill='none'/>
 </g>
 </g>
-<g stroke-width='0.2'>
+<g stroke-width='0.45'>
 <g fill='#808080' stroke='#808080'>
 <path d='M0-2.13397V2.13397M150-2.13397V2.13397M300-2.13397V2.13397' fill='none'/>
 </g>
 </g>
-<g stroke-width='0.2'>
+<g stroke-width='0.45'>
 <g fill='#808080' stroke='#808080'>
 <path d='M-2.1286 0H2.1286M-2.1286 27.87247H2.1286M-2.1286 55.74493H2.1286M-2.1286 83.6174H2.1286M-2.1286 111.48987H2.1286' fill='none'/>
 </g>
@@ -76,7 +76,7 @@
 <clipPath id='pgfcp6'>
 <path d='M0 0H300V111.48987H0Z'/> </clipPath>
 <g clip-path='url(#pgfcp6)'>
-<g stroke-width='0.4'>
+<g stroke-width='0.45'>
 <g fill='#dee6f7' stroke='#dee6f7'>
 <path d='M0 44.59595L45.14694 50.17044L104.8439 55.74493L150 61.31943L195.14694 66.89392L254.8439 72.46841L300 78.04291V55.74493L254.8439 50.17044L195.14694 44.59595L150 39.02145L104.8439 33.44696L45.14694 27.87247L0 22.29797Z' stroke='none'/>
 </g>
@@ -85,12 +85,12 @@
 <g transform='translate(-150.0,0.0)'>
 <g stroke='none' transform='scale(-1.00375,1.00375)translate(-35.730026,48.626048)scale(-1,-1)'/>
 </g>
-<g stroke-width='0.4'>
-<g stroke-width='0.4'>
-<g stroke-width='0.4'>
-<g stroke-width='0.4'>
-<g stroke-width='0.4'>
-<g stroke-width='0.4'>
+<g stroke-width='0.45'>
+<g stroke-width='0.45'>
+<g stroke-width='0.45'>
+<g stroke-width='0.45'>
+<g stroke-width='0.45'>
+<g stroke-width='0.45'>
 <g transform='translate(-5.93755,-11.90694)'>
 <g stroke='none' transform='scale(-1.00375,1.00375)translate(-35.730026,48.626048)scale(-1,-1)'>
 <g fill='#000'>
@@ -184,7 +184,7 @@
 </g>
 <g fill='#c8d6f1' stroke='#c8d6f1'>
 </g>
-<g stroke-width='0.4'>
+<g stroke-width='0.45'>
 </g>
 </g>
 </g>

@@ -17,7 +17,7 @@
 <g id='page7'>
 <g stroke-miterlimit='10' transform='translate(25.972048,25.406754)scale(0.996264,-0.996264)'>
 <g fill='#000' stroke='#000'>
-<g stroke-width='0.4'>
+<g stroke-width='0.45'>
 <g stroke-width='0.55'>
 <g fill='#65717b' stroke='#65717b'>
 <path d='M-94.06445 0H94.16904' fill='none'/>
@@ -79,8 +79,8 @@
 </g>
 <g fill='#2358c4' stroke='#2358c4'>
 <g stroke-width='0.8'>
-<g stroke-opacity='.38'>
-<g fill-opacity='.38'>
+<g stroke-opacity='0.75'>
+<g fill-opacity='0.55'>
 <path d='M-76.73718 28.77617L76.73718-28.77617' fill='none'/>
 </g>
 </g>
@@ -88,8 +88,8 @@
 </g>
 <g fill='#2358c4' stroke='#2358c4'>
 <g stroke-width='0.8'>
-<g stroke-opacity='.38'>
-<g fill-opacity='.38'>
+<g stroke-opacity='0.75'>
+<g fill-opacity='0.55'>
 <path d='M-76.73718 0H76.73718' fill='none'/>
 </g>
 </g>
@@ -97,8 +97,8 @@
 </g>
 <g fill='#2358c4' stroke='#2358c4'>
 <g stroke-width='0.8'>
-<g stroke-opacity='.38'>
-<g fill-opacity='.38'>
+<g stroke-opacity='0.75'>
+<g fill-opacity='0.55'>
 <path d='M-76.73718-28.77617L76.73718 28.77617' fill='none'/>
 </g>
 </g>

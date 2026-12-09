@@ -34,7 +34,7 @@
 <g id='page4'>
 <g stroke-miterlimit='10' transform='translate(8.794322,10.930249)scale(0.996264,-0.996264)'>
 <g fill='#000' stroke='#000'>
-<g stroke-width='0.4'>
+<g stroke-width='0.45'>
 <g stroke-width='0.55'>
 <g fill='#65717b' stroke='#65717b'>
 <path d='M-76.82231 0H74.82126' fill='none'/>
@@ -84,7 +84,7 @@
 </g>
 </g>
 <g fill='#2358c4' stroke='#2358c4'>
-<g fill-opacity='.08'>
+<g fill-opacity='0.55'>
 <path d='M-68.2864-31.29819L66.86412 49.7923V61.17322L-68.2864-19.91682Z' stroke='none'/>
 </g>
 </g>

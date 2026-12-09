@@ -23,7 +23,7 @@
 <g id='page6'>
 <g stroke-miterlimit='10' transform='translate(-57.570731,77.628373)scale(0.996264,-0.996264)'>
 <g fill='#000' stroke='#000'>
-<g stroke-width='0.4'>
+<g stroke-width='0.45'>
 <g stroke-width='0.55'>
 <g fill='#65717b' stroke='#65717b'>
 <path d='M-9.95839 0H154.48816' fill='none'/>
@@ -73,7 +73,7 @@
 </g>
 </g>
 <g fill='#2358c4' stroke='#2358c4'>
-<g fill-opacity='.12'>
+<g fill-opacity='0.55'>
 <path d='M-9.95839-12.34831L159.33466 114.72113V124.28084L-9.95839-2.78864Z' stroke='none'/>
 </g>
 </g>

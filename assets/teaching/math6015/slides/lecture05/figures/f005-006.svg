@@ -18,7 +18,7 @@
 <g id='page6'>
 <g stroke-miterlimit='10' transform='translate(-60.857523,48.914471)scale(0.996264,-0.996264)'>
 <g fill='#000' stroke='#000'>
-<g stroke-width='0.4'>
+<g stroke-width='0.45'>
 <g stroke-width='0.55'>
 <g fill='#65717b' stroke='#65717b'>
 <path d='M0 0H142.5386' fill='none'/>
@@ -68,7 +68,7 @@
 </g>
 </g>
 <g fill='#2358c4' stroke='#2358c4'>
-<g fill-opacity='.16'>
+<g fill-opacity='0.55'>
 <path d='M29.87538 0V13.41446H49.7923V0ZM49.7923 13.41446' stroke='none'/>
 </g>
 </g>
@@ -98,7 +98,7 @@
 </g>
 </g>
 <g fill='#2358c4' stroke='#2358c4'>
-<g fill-opacity='.16'>
+<g fill-opacity='0.55'>
 <path d='M69.70923 0V53.64494H89.62614V0ZM89.62614 53.64494' stroke='none'/>
 </g>
 </g>
@@ -129,7 +129,7 @@
 </g>
 </g>
 <g fill='#2358c4' stroke='#2358c4'>
-<g fill-opacity='.16'>
+<g fill-opacity='0.55'>
 <path d='M109.54308 0V89.41826H129.45999V0ZM129.45999 89.41826' stroke='none'/>
 </g>
 </g>
