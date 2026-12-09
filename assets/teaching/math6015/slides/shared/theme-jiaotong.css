@@ -1,0 +1,273 @@
+/* 主题：交大讲堂 —— 学术期刊版式。
+   讲义原有的辨识度只藏在章节分隔页里（交大红 + 老校门线稿）。这套主题把同一套语言
+   铺到整本讲义：衬线标题与章节号、朱红结构线、等宽的页码与出处、更方正的控件。
+   通过 catalog.json 的 "theme" 字段启用，lecture00 先行。 */
+
+/* ── 设计变量 ───────────────────────────────────────────── */
+/* 变量定义在 :root 上，连续阅读模式的深色配色（reading.css 写在 body 上）才能覆盖。 */
+:root {
+  --accent: #a6192e;
+  --accent-soft: rgba(166, 25, 46, 0.07);
+  --accent-line: rgba(166, 25, 46, 0.28);
+  --ink: #1b232b;
+  --muted: #6b7782;
+  --paper: #fdfcf9;
+  --line: #e3e0d7;
+  --font-display: "Songti SC", "STSong", "Source Han Serif SC", "Noto Serif CJK SC", "SimSun", Georgia, "Times New Roman", serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  background: var(--paper);
+  color: var(--ink);
+}
+/* 连续阅读模式的深色配色沿用 reading.css 的容器查询，这里只补主题自己的变量。 */
+@container lecture-theme style(--reading-night: 1) {
+  body:is(:is(.course-deck, .lecture-deck), .lecture-deck) {
+    --accent: #e8838f;
+    --accent-soft: rgba(232, 131, 143, 0.12);
+    --accent-line: rgba(232, 131, 143, 0.4);
+    --line: #475b56;
+  }
+}
+
+/* ── 页面标题：衬线 + 落在页眉细线上的一小段朱红标记 ─────── */
+:is(.course-deck, .lecture-deck) .slide-heading h2 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+:is(.course-deck, .lecture-deck) .slide-heading {
+  position: relative;
+}
+:is(.course-deck, .lecture-deck) .slide-heading::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 54px;
+  height: 3px;
+  background: var(--accent);
+}
+:is(.course-deck, .lecture-deck) .slide-heading > .interactive-label {
+  font-family: var(--font-mono);
+  font-size: calc(12px * var(--font-notes-scale, 1));
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  background: transparent;
+  border: 1px solid var(--accent-line);
+  border-radius: 2px;
+  padding: 4px 8px;
+}
+
+/* ── 链接与强调：统一到朱红 ─────────────────────────────── */
+:is(.course-deck, .lecture-deck) .slide-body a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+/* ── 正文与公式 ─────────────────────────────────────────── */
+:is(.course-deck, .lecture-deck) .slide-body {
+  line-height: 1.78;
+}
+:is(.course-deck, .lecture-deck) .slide-body h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.01em;
+}
+/* 基础样式给 .block 的左边线是绿色，标题已经改朱红，边线要跟上。 */
+:is(.course-deck, .lecture-deck) .slide-body .block {
+  border-left-color: var(--accent-line);
+}
+:is(.course-deck, .lecture-deck) .slide-body .typeset-math.is-display {
+  margin-block: 26px;
+}
+
+/* ── 图注：小号、灰、衬线 ───────────────────────────────── */
+:is(.course-deck, .lecture-deck) .source-figure figcaption,
+:is(.course-deck, .lecture-deck) .lab-chart figcaption {
+  font-family: var(--font-display);
+  font-size: calc(15px * var(--font-notes-scale, 1));
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  padding-top: 8px;
+}
+
+/* ── 信息卡：朱红左边线 + 衬线标签 ─────────────────────── */
+:is(.course-deck, .lecture-deck) .course-facts > div {
+  border-left: 3px solid var(--accent);
+  background: var(--accent-soft);
+  border-radius: 0 2px 2px 0;
+}
+:is(.course-deck, .lecture-deck) .course-facts dt {
+  font-family: var(--font-display);
+  color: var(--accent);
+  letter-spacing: 0.04em;
+}
+
+/* ── 页脚：细线 + 等宽页码 ─────────────────────────────── */
+:is(.course-deck, .lecture-deck) .slide-footer {
+  border-top: 1px solid var(--accent-line);
+  font-family: var(--font-mono);
+  font-size: calc(12px * var(--font-notes-scale, 1));
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+:is(.course-deck, .lecture-deck) .slide-footer .slide-section {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+}
+:is(.course-deck, .lecture-deck) .slide-footer > span:last-child {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── 控件：方角、细描边 ─────────────────────────────────── */
+:is(.course-deck, .lecture-deck)
+  :is(.cover-outline button, .cover-actions button, .lab-choice, .plot-views button, .lab-tools button, .play-controls button) {
+  border-radius: 2px;
+}
+:is(.course-deck, .lecture-deck) .lab-choice:has(input:checked) {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+:is(.course-deck, .lecture-deck) .lab-choice input {
+  accent-color: var(--accent);
+}
+:is(.course-deck, .lecture-deck) .play-controls button:first-child {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+:is(.course-deck, .lecture-deck) .play-controls button:first-child:hover {
+  filter: brightness(1.08);
+}
+
+/* ── 封面 ───────────────────────────────────────────────── */
+:is(.course-deck, .lecture-deck) .cover .slide-body {
+  position: relative;
+  overflow: hidden;
+}
+:is(.course-deck, .lecture-deck) .cover-gate {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 58%;
+  max-height: 74%;
+  object-fit: contain;
+  object-position: right bottom;
+  opacity: 0.16;
+  pointer-events: none;
+}
+:is(.course-deck, .lecture-deck) .cover-copy {
+  max-width: 760px;
+  padding-top: 86px;
+  position: relative;
+  z-index: 1;
+}
+:is(.course-deck, .lecture-deck) .cover-kicker {
+  font-family: var(--font-mono);
+  font-size: calc(14px * var(--font-notes-scale, 1));
+  letter-spacing: 0.3em;
+  color: var(--accent);
+  padding-left: 14px;
+  border-left: 3px solid var(--accent);
+}
+:is(.course-deck, .lecture-deck) .cover h1 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: calc(82px * var(--font-title-scale, 1));
+  letter-spacing: 0.02em;
+  line-height: 1.12;
+  margin: 26px 0 0;
+}
+:is(.course-deck, .lecture-deck) .cover-subtitle {
+  font-family: var(--font-display);
+  font-size: calc(26px * var(--font-title-scale, 1));
+  color: var(--muted);
+  letter-spacing: 0.04em;
+  margin-top: 18px;
+}
+:is(.course-deck, .lecture-deck) .cover-outline {
+  margin: 44px 0 0;
+  gap: 10px;
+}
+:is(.course-deck, .lecture-deck) .cover-outline button {
+  font-family: var(--font-display);
+  font-size: 15px;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-left: 2px solid var(--accent-line);
+  padding: 9px 14px;
+}
+:is(.course-deck, .lecture-deck) .cover-outline button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+:is(.course-deck, .lecture-deck) .cover-actions {
+  margin-top: 26px;
+}
+:is(.course-deck, .lecture-deck) .cover-actions button:not(.quiet) {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+:is(.course-deck, .lecture-deck) .cover-actions button:not(.quiet):hover {
+  filter: brightness(1.08);
+}
+:is(.course-deck, .lecture-deck) .cover-actions button.quiet {
+  border-color: var(--accent-line);
+  color: var(--accent);
+}
+:is(.course-deck, .lecture-deck) .cover-credit {
+  font-family: var(--font-mono);
+  font-size: calc(12px * var(--font-notes-scale, 1));
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+/* ── 章节分隔页：放大章节号，校门更实 ───────────────────── */
+:is(.course-deck, .lecture-deck) .section-divider {
+  background: var(--paper);
+}
+:is(.course-deck, .lecture-deck) .section-divider-kicker {
+  font-family: var(--font-mono);
+  letter-spacing: 0.28em;
+  color: var(--accent);
+}
+:is(.course-deck, .lecture-deck) .section-divider-number {
+  font-family: var(--font-display);
+  font-size: 168px !important;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 0.95;
+  color: var(--accent);
+}
+:is(.course-deck, .lecture-deck) .section-divider-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  /* section-dividers.css 硬编码了 #202b35，深色阅读模式下不可读；改用 --ink。 */
+  color: var(--ink);
+}
+:is(.course-deck, .lecture-deck) .section-divider-gate {
+  opacity: 0.32;
+  width: 74%;
+  left: 24%;
+  bottom: 10px;
+  height: 330px;
+}
+
+/* ── 连续阅读与打印 ─────────────────────────────────────── */
+.reading :is(.course-deck, .lecture-deck) .cover-gate {
+  width: 52%;
+  opacity: 0.12;
+}
+@media print {
+  :is(.course-deck, .lecture-deck) .slide-heading h2 {
+    background: none;
+    padding-bottom: 0;
+  }
+  :is(.course-deck, .lecture-deck) .cover-gate {
+    display: none;
+  }
+}

@@ -38,7 +38,7 @@
 <g id='page34'>
 <g stroke-miterlimit='10' transform='translate(-15.876924,-6.443154)scale(0.996264,-0.996264)'>
 <g fill='#000' stroke='#000'>
-<g stroke-width='0.4'>
+<g stroke-width='0.45'>
 <g transform='translate(-46.47289,53.00272)'>
 <g stroke='none' transform='scale(-1.00375,1.00375)translate(-15.876924,-6.443154)scale(-1,-1)'>
 <g fill='#65717b'>
@@ -53,7 +53,7 @@
 </g>
 </g>
 <g fill='#2358c4' stroke='#2358c4'>
-<g fill-opacity='.18'>
+<g fill-opacity='0.55'>
 <path d='M-45.9511 21.62416L-23.2459 15.6775L-17.29924 32.97676L-29.73328 43.78864Z' stroke='none'/>
 </g>
 </g>
@@ -75,7 +75,7 @@
 </g>
 </g>
 <g fill='#e8871a' stroke='#e8871a'>
-<g fill-opacity='.19'>
+<g fill-opacity='0.55'>
 <path d='M-11.89331 26.48938C-4.05434 14.05576 11.35258 16.21822 13.51505 28.11111C14.59607 37.84198 1.08101 41.89674-11.89331 26.48938Z' stroke='none'/>
 </g>
 </g>
@@ -109,7 +109,7 @@
 </g>
 </g>
 <g fill='#00816e' stroke='#00816e'>
-<g fill-opacity='.16'>
+<g fill-opacity='0.55'>
 <path d='M40.00444 12.97433C61.6286 10.54172 73.52191 20.00243 68.92685 37.30167C63.25034 49.73529 43.24832 48.3837 35.67993 36.22023C31.89532 26.75995 32.43604 17.29924 40.00444 12.97433Z' stroke='none'/>
 </g>
 </g>
@@ -208,7 +208,7 @@
 </g>
 </g>
 <g fill='#2358c4' stroke='#2358c4'>
-<g fill-opacity='.18'>
+<g fill-opacity='0.55'>
 <path d='M-39.46413-57.20413V-50.4466H-19.4617V-57.20413ZM-19.4617-50.4466' stroke='none'/>
 </g>
 </g>
@@ -216,7 +216,7 @@
 <path d='M-39.46413-57.20413V-50.4466H-19.4617V-57.20413ZM-19.4617-50.4466' fill='none'/>
 </g>
 <g fill='#e8871a' stroke='#e8871a'>
-<g fill-opacity='.18'>
+<g fill-opacity='0.55'>
 <path d='M-39.46413-48.5547V-42.60805H-19.4617V-48.5547ZM-19.4617-42.60805' stroke='none'/>
 </g>
 </g>
@@ -310,7 +310,7 @@
 </g>
 </g>
 <g fill='#00816e' stroke='#00816e'>
-<g fill-opacity='.18'>
+<g fill-opacity='0.55'>
 <path d='M19.73186-57.20413V-42.60805H39.73428V-57.20413ZM39.73428-42.60805' stroke='none'/>
 </g>
 </g>
